@@ -1,5 +1,5 @@
 name: lucky_cache
-version: 0.3.0
+version: 0.3.1
 
 authors:
   - Jeremy Woertink <jeremywoertink@gmail.com>
@@ -11,6 +11,7 @@ license: MIT
 dependencies:
   splay_tree_map:
     github: wyhaines/splay_tree_map.cr
+    version: ~> 1.0.0
   habitat:
     github: luckyframework/habitat
     version: ~> 0.4.9
